@@ -1,4 +1,4 @@
-# PyKart Bug Fix Day 2: Functions
+# PyKart Bug Fix Day 5: Functions
 
 PyKart's developers have split the API into **three files**, the way real projects are organised. They used functions everywhere, but made **5 mistakes** with them. Customers are complaining, and your job is to find and fix each bug.
 
